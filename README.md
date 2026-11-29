@@ -2,8 +2,9 @@
 
 I am a developer and artist with a background in music composition, sound art and data science.
 
-My programming interests lie at the intersection of audio, data and machine learning, with a growing focus on the creative applications of human-centred design. 
+My interests are very multimedia in nature and are often found orbiting around audio, music, data, machine learning, embedded systems and sensors. 
 
+Success is a design problem!
 <!-- 
 ###### _I am currently working on..._ 
 -->
