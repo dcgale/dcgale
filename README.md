@@ -4,7 +4,9 @@ I am a developer and artist with a background in music composition, sound art an
 
 My interests are very multimedia in nature and are often found orbiting around audio, music, data, machine learning, embedded systems and sensors. 
 
-Success is a design problem!
+
+✌🏻 _thoughtful design makes things easier in life_ ✌🏻
+
 <!-- 
 ###### _I am currently working on..._ 
 -->
