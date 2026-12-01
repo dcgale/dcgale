@@ -2,10 +2,9 @@
 
 I am a developer and artist with a background in music composition, sound art and data science.
 
-My interests are very multimedia in nature and are often found orbiting around audio, music, data, machine learning, embedded systems and sensors. 
+My interests are intermedia in nature and are often found orbiting around audio, music, data, machine learning, embedded systems and sensors. 
 
-
-✌🏻 _thoughtful design makes things easier in life_ ✌🏻
+I am highly motivated by design, "connecting the dots", and asking thoughtful questions. 
 
 <!-- 
 ###### _I am currently working on..._ 
